@@ -78,6 +78,7 @@ jobs:
 
       - name: Build unsigned .app
         run: |
+          set -o pipefail
           mkdir -p build
           xcodebuild \
             -project iosApp/iosApp.xcodeproj \
