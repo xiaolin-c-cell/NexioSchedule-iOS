@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Ad-Hoc 分发：需付费 Apple Developer，且描述文件包含目标设备 UDID -->
+    <key>method</key>
+    <string>ad-hoc</string>
+    <key>signingStyle</key>
+    <string>manual</string>
+    <!-- 改成你自己的 Apple Developer Team ID -->
+    <key>teamID</key>
+    <string>REPLACE_WITH_YOUR_TEAM_ID</string>
+    <!-- 改成你在 Apple Developer 创建的 Ad-Hoc 描述文件名称 -->
+    <key>provisioningProfiles</key>
+    <dict>
+        <key>com.haooz.iosschedule</key>
+        <string>REPLACE_WITH_MAIN_ADHOC_PROFILE</string>
+        <key>com.haooz.iosschedule.CourseWidget</key>
+        <string>REPLACE_WITH_WIDGET_ADHOC_PROFILE</string>
+    </dict>
+    <key>stripSwiftSymbols</key>
+    <true/>
+    <key>uploadBitcode</key>
+    <false/>
+    <key>compileBitcode</key>
+    <false/>
+</dict>
+</plist>
